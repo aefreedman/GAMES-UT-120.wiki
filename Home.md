@@ -2,7 +2,8 @@
 
 1. [Download Unity Hub + Unity](https://unity3d.com/get-unity/download)
     - Download **Unity Hub** and install it
-    - Open Unity Hub and install the latest version of `2019.2` (2019.2.3f1 as of this writing) -- go to "Installs" and press the "Add" button
+    - Open Unity Hub and install the latest version of `2019.2` (2019.2.3f1 as of this writing) 
+      - go to "Installs" and press the "Add" button
       - Make sure to install WebGL build support
       - You do not need to add any of the other install options
 2. [Create a JetBrains student account](https://www.jetbrains.com/student/)

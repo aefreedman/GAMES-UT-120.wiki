@@ -13,7 +13,7 @@
     - Star this repository
 5. Make an [Itch.io](Itch.io) account
 6. Download and install [Slack](slack.com)
-7. Sign in to the NYU Game Center Slack using your NYU email and join `#u120mw_f19_introdev`
+7. Sign in to the [NYU Game Center Slack](gamecenter.slack.com) using your NYU email and join `#u120mw_f19_introdev`
 
 **Bring your laptop to class!**
 

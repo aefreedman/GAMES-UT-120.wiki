@@ -1,0 +1,2 @@
+## Gotchas
+After updating to a new version of Rider (20XX.**X**), go back into your Unity Preferences > External Tools and set the External Script Editor to "JetBrains Rider" (It will say "rider64.exe/.app"). If you forget to do this, Rider may have trouble attaching to Unity and you won't be able to debug.

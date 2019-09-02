@@ -11,9 +11,9 @@
 3. [Download JetBrains Rider](https://www.jetbrains.com/rider/)
 4. [Make a GitHub account](https://github.com/join?source=header-home)
     - Star this repository
-5. Make an [Itch.io](Itch.io) account
+5. Make an [Itch.io](https://Itch.io) account
 6. Download and install [Slack](slack.com)
-7. Sign in to the [NYU Game Center Slack](nyugamecenter.slack.com) using your NYU email and join `#u120mw_f19_introdev`
+7. Sign in to the [NYU Game Center Slack](https://nyugamecenter.slack.com) using your NYU email and join `#u120mw_f19_introdev`
 
 **Bring your laptop to class!**
 

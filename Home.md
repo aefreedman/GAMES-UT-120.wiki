@@ -20,8 +20,6 @@
 
 ## RESOURCES
 
-[GAMES](http://gcserver.magnet.nyu.edu/~bennett/emu/intro.html)
-
 ### Tutorials/Lectures from class
 [Presentations Folder](https://drive.google.com/open?id=0B-RxoYJ5gyHDX3ZzS2RyUXR1aXM)
 

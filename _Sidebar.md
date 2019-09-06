@@ -2,9 +2,10 @@
 
 # Assignments
 
-* [[UFO Tutorial]]
-* [Pong](files/How_to_Make_Pong.pdf)
+* [Pong](files/How_to_Make_Pong.pdf) -- due Sept. 9
 <!--
+
+* [[UFO Tutorial]]
 
 # Projects
 

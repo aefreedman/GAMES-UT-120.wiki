@@ -14,6 +14,7 @@
 5. Make an [Itch.io](https://Itch.io) account
 6. Download and install [Slack](https://slack.com)
 7. Sign in to the [NYU Game Center Slack](https://nyugamecenter.slack.com) using your NYU email and join `#u120mw_f19_introdev`
+    - If you are not a Game Design major, send me an email from your NYU email requesting access. I will then add you as a guest.
 
 **Bring your laptop to class!**
 

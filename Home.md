@@ -21,7 +21,7 @@
 ## RESOURCES
 
 ### Tutorials/Lectures from class
-[Presentations Folder](https://drive.google.com/open?id=0B-RxoYJ5gyHDX3ZzS2RyUXR1aXM)
+[Presentations Folder](https://drive.google.com/open?id=0B-RxoYJ5gyHDX3ZzS2RyUXR1aXM) (you must use your NYU gmail account)
 
 ### Quick Info
 

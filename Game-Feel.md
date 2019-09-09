@@ -22,7 +22,7 @@ Important considerations when using Steve Swink's definition of game feel:
 
 For this class, we're only going to focus on Steve's basic definition, which is more than enough to get you started. Additionally, I prefer to evaluate game feel in a relative way, rather than a proscriptive way, as Steve does.
 
-For me, a good feeling game is one in which every element of the game is coordinated to provide and experience that matches the player's expectations.
+For me, a good feeling game is one in which every element of the game is coordinated to provide an experience that matches the player's expectations.
 
 ## The Building Blocks
 

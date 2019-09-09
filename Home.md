@@ -20,6 +20,8 @@
 
 ## RESOURCES
 
+[Class Schedule](https://www.notion.so/d9158fddbe414b489c6654aeaca96701?v=67183135c25d4e8f835ad92ca272031a)
+
 ### Tutorials/Lectures from class
 [Presentations Folder](https://drive.google.com/open?id=0B-RxoYJ5gyHDX3ZzS2RyUXR1aXM) (you must use your NYU gmail account)
 

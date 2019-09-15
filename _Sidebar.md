@@ -19,6 +19,7 @@
 
 * [Presentations Folder](https://drive.google.com/open?id=0B-RxoYJ5gyHDX3ZzS2RyUXR1aXM)
 * [[Game Feel]]
+* [Sprite Rendering in Unity](https://www.notion.so/Sprite-Rendering-in-Unity-4ab1fda5e5d14afa992ec8fe0689b4eb)
 * [[Intro to Shadergraph]]
 * [[Ink]]
 
